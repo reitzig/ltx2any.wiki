@@ -37,7 +37,7 @@ Then,
 
 ## Integration with editors and IDEs
 
-## TeXstudio
+### TeXstudio
 
  0. Open `Preferences -> Build`.
 
@@ -51,3 +51,15 @@ Then,
 ![](https://cloud.githubusercontent.com/assets/8226363/12089414/c8c7f884-b2e4-11e5-892b-be781f6f819d.png)
 
 <sub>[Provided by samcarter8](https://github.com/akerbos/ltx2any/issues/75#issuecomment-168663566)</sub>
+
+### SumatraPDF
+[Sumatra PDF](http://www.sumatrapdfreader.org/) is a PDF reader for Windows, which allows seamless reloading of generated PDFs without the need that the PDFs have to be closed.
+
+To enable clicking on link in the `.log.pdf` file, do following steps:
+
+1. Download [sumatrapdfrestrict.ini](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini).
+2. Open the file in an editor.
+3. Replace the last line by `SafeFileTypes = *`.
+4. Move the file into `C:\Program Files (x86)\SumatraPDF`.
+
+<sub>[Provided by koppor](https://github.com/akerbos/ltx2any/pull/78)</sub>
