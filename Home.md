@@ -48,4 +48,6 @@ Then,
 
  2. Change `Build & View` to `txs:///ltx2any | txs:///view-pdf`. 
 
+![](https://cloud.githubusercontent.com/assets/8226363/12089414/c8c7f884-b2e4-11e5-892b-be781f6f819d.png)
+
 <sub>[Provided by samcarter8](https://github.com/akerbos/ltx2any/issues/75#issuecomment-168663566)</sub>
