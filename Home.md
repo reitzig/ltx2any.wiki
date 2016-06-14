@@ -36,3 +36,16 @@ Then,
 <sub>[Provided by koppor](https://github.com/akerbos/ltx2any/pull/61/files)</sub>
 
 ## Integration with editors and IDEs
+
+## TeXstudio
+
+ 0. Open `Preferences -> Build`.
+
+ 1. add a User Command named `ltx2any:ltx2any` with content `/your/path/to/ltx2any/ltx2any -lf raw -synctex %`.
+
+    *Note:* Option `-lf raw` (raw logfile) enables error/warning display of TeXStudio. If you want to use any
+    of the processed ltx2any logs, change this accordingly.
+
+ 2. Change `Build & View` to `txs:///ltx2any | txs:///view-pdf`. 
+
+<sub>[Provided by samcarter8](https://github.com/akerbos/ltx2any/issues/75#issuecomment-168663566)</sub>
