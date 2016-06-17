@@ -5,7 +5,7 @@ Aside from a working LaTeX installation ([TeX Live](http://tug.org/texlive/) rec
  * a working Ruby installation (version 2.3.0 or higher) and
  * a working Gnuplot installation.
 
-The latter is due to a shortcoming in how dependencies are handles (cf. [#65](https://github.com/akerbos/ltx2any/issues/65)). This is going to be fixed at some point in the future.
+The latter is due to a shortcoming in how dependencies are handled (cf. [#65](https://github.com/akerbos/ltx2any/issues/65)). This is going to be fixed at some point in the future.
 
 Then,
 
