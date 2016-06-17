@@ -37,6 +37,8 @@ Then,
 
 ## Integration with editors, viewers and IDEs
 
+There is plenty of tool support for LaTeX and friends; see [here](http://tex.stackexchange.com/questions/339/latex-editors-ides) for an extensive list. You'll find some tips on how to configure some tools to work well with ltx2any or its products below; if you have anything to add, please open a [ticket](https://github.com/akerbos/ltx2any/issues/new)!
+
 ### Evince under Apparmor
 
 Evince (and possibly other PDF viewers) may not have permission to open external programs on some platforms like e.g. Ubuntu that use Apparmor; that includes opening TeX files linked in PDF logs created by ltx2any. Find instructions for allowing Evince to start text editors (or any program) [here](http://askubuntu.com/a/693473/69674).
