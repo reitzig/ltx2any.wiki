@@ -35,7 +35,11 @@ Then,
 
 <sub>[Provided by koppor](https://github.com/akerbos/ltx2any/pull/61/files)</sub>
 
-## Integration with editors and IDEs
+## Integration with editors, viewers and IDEs
+
+### Evince under Apparmor
+
+Evince (and possibly other PDF viewers) may not have permission to open external programs on some platforms like e.g. Ubuntu that use Apparmor; that includes opening TeX files linked in PDF logs created by ltx2any. Find instructions for allowing Evince to start text editors (or any program) [here](http://askubuntu.com/a/693473/69674).
 
 ### TeXstudio
 
@@ -53,13 +57,13 @@ Then,
 <sub>[Provided by samcarter8](https://github.com/akerbos/ltx2any/issues/75#issuecomment-168663566)</sub>
 
 ### SumatraPDF
-[Sumatra PDF](http://www.sumatrapdfreader.org/) is a PDF reader for Windows, which allows seamless reloading of generated PDFs without the need that the PDFs have to be closed.
+[Sumatra PDF](http://www.sumatrapdfreader.org/) is a PDF reader for Windows which allows seamless reloading of generated PDFs without the need to reopen them.
 
-To enable clicking on link in the `.log.pdf` file, do following steps:
+To enable opening TeX files via links in `.log.pdf` files, do the following:
 
 1. Download [sumatrapdfrestrict.ini](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini).
-2. Open the file in an editor.
-3. Replace the last line by `SafeFileTypes = *`.
+2. Open the file in a text editor.
+3. Replace the last line with `SafeFileTypes = *`.
 4. Move the file into `C:\Program Files (x86)\SumatraPDF`.
 
 <sub>[Provided by koppor](https://github.com/akerbos/ltx2any/pull/78)</sub>
