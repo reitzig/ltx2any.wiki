@@ -2,19 +2,25 @@
 
 Aside from a working LaTeX installation ([TeX Live](http://tug.org/texlive/) recommended), all you need is a working Ruby installation (version 2.3.0 or higher).
 
-Then,
+Then, you need to do the following:
 
- * clone ltx2any to your machine with Git, e.g.
-    
-   `git clone https://github.com/reitzig/ltx2any.git /your/path/to/ltx2any`
-
-    on UNIX-style shells, and
-
- * put (a link to) `ltx2any.rb` into the PATH.
+ * Clone this repository.
+ * Install the dependencies.
+ * Put `ltx2any.rb` on the PATH.
 
 ### Tips for GNU/Linux
 
- * You can symlink Bash script `ltx2any` from a folder in your PATH.
+ * These are all the necessary steps:
+
+    ```
+    git clone https://github.com/reitzig/ltx2any.git /your/path/to/ltx2any
+    cd /your/path/to/ltx2any
+    gem install bundler
+    bundle install
+    cd ~/bin # or another directory on your PATH
+    ln -s /your/path/to/ltx2any/ltx2any.rb ltx2any
+    ```
+
  * A convenient way to install Pandoc is with `cabal update; cabal install pandoc`.
    You can keep it up to date using the same command.
 
