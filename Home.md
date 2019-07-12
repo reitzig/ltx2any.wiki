@@ -5,7 +5,7 @@ Aside from a working LaTeX installation ([TeX Live](http://tug.org/texlive/) rec
 Then, you need to do the following:
 
  * Clone this repository.
- * Install the dependencies.
+ * [Install the dependencies](https://bundler.io/).
  * Put `ltx2any.rb` on the PATH.
 
 ### Tips for GNU/Linux
