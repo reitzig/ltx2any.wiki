@@ -1,6 +1,6 @@
 ## Installation
 
-Aside from a working LaTeX installation ([TeX Live](http://tug.org/texlive/) recommended), all you need is a working Ruby installation (version 2.3.0 or higher).
+Aside from a working LaTeX installation ([TeX Live](http://tug.org/texlive/) recommended), all you need is a working Ruby installation (version 3.1 or higher).
 
 Then, you need to do the following:
 
